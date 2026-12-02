@@ -1,4 +1,4 @@
-# MGS-Castellano v0.1.3
+# MGS-Castellano v1.2.3
 
 Proyecto independiente, gratuito y no comercial de Metal Gear Solid PAL en castellano para Windows x64.
 
@@ -17,7 +17,7 @@ Proyecto independiente, gratuito y no comercial de Metal Gear Solid PAL en caste
 
 ## Instalacion
 
-1. Descargar y extraer MGS-Castellano-v0.1.3.zip.
+1. Descargar y extraer MGS-Castellano-v1.2.3.zip.
 2. Ejecutar MGS-Castellano-Launcher.exe.
 3. Entrar en SISTEMA y seleccionar los CUE originales PAL castellano de ambos discos.
 4. Pulsar GUARDAR. Los ejecutables se extraen automaticamente.
@@ -59,3 +59,10 @@ Estas fuentes corresponden a nuestras modificaciones disponibles. No constituyen
 Proyecto desarrollado por su creador con la asistencia tecnica de ChatGPT (OpenAI).
 
 Se respetan las licencias de los componentes originales. Consultar LICENSES. Metal Gear Solid pertenece a sus respectivos titulares. Proyecto no afiliado oficialmente a Konami.
+
+## Novedades de la v1.2.3
+
+- Formato 16:9 a pantalla completa sin bandas negras laterales.
+- Compatibilidad con formato ultrapanoramico 21:9.
+- Activacion de la proyeccion panoramica mediante GTE.
+- Compatibilidad panoramica con resolucion interna 4K y supermuestreo 2.0.
