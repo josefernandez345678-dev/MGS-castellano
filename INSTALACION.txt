@@ -1,0 +1,133 @@
+﻿============================================================
+              MGS-CASTELLANO v0.1.3
+           INSTALACION Y MANUAL DE USUARIO
+============================================================
+
+IMPORTANTE: FORMATO OBLIGATORIO DE LOS DISCOS
+
+El juego debe estar en archivos CUE y BIN.
+Debe ser la version original PAL en castellano.
+
+CD1: SLES-01734.
+CD2: SLES-11734.
+
+Cada archivo CUE debe estar junto a su archivo BIN correspondiente. Desde el launcher debes seleccionar los archivos CUE, no los BIN. No utilices ISO, CHD, PBP, ZIP o RAR directamente.
+
+1. INSTALACION
+
+Extrae completamente el ZIP en una carpeta.
+Ejecuta MGS-Castellano-Launcher.exe.
+OpenBIOS viene incluida y configurada por defecto.
+Entra en SISTEMA y selecciona los archivos CUE de ambos discos.
+Pulsa GUARDAR.
+Entra en JUGAR, selecciona el disco y comienza la partida.
+OpenBIOS se utiliza automaticamente. No necesitas configurar ninguna BIOS.
+
+2. NOVEDADES DE LA VERSION v0.1.3
+
+Nuevo launcher dorado y negro desarrollado en C#.
+Motor PAL con mejoras graficas.
+Perfiles graficos avanzados.
+Texturas HD independientes para ambos discos.
+Siete trucos integrados.
+Deteccion de teclado y mandos compatibles.
+Iconos personalizados de Snake.
+Cierre automatico opcional del launcher.
+
+3. CONFIGURACION GRAFICA
+
+En GRÁFICOS puedes configurar el renderizador, pantalla, aspecto, resolucion interna, filtrado, antialiasing, VSync, PGXP, supermuestreo y efectos CRT.
+
+Perfiles disponibles:
+- 4K UHD maxima calidad.
+- Cine ultrapanoramico.
+- PlayStation 1998.
+- 1080p rendimiento.
+- Personalizado.
+
+Pulsa GUARDAR para aplicar los cambios.
+
+4. INSTALACION DE TEXTURAS HD
+
+Descarga el paquete de texturas HD PAL castellano desde:
+https://gbatemp.net/threads/psx-metal-gear-solid-textures-hd-x4-pal-spa-sles-01734-cd1-sles-11734-cd2.680258/
+
+Descomprime el archivo RAR utilizando WinRAR o 7-Zip.
+
+Copia las texturas del CD1 en:
+mods/texture-packs/SLES-01734/replacements/
+
+Copia las texturas del CD2 en:
+mods/texture-packs/SLES-11734/replacements/
+
+No mezcles las texturas de ambos discos ni cambies sus nombres.
+Abre GRÁFICOS en el launcher.
+Marca Activar texturas HD.
+Desmarca Volcado de texturas originales.
+Pulsa GUARDAR.
+Inicia el disco correspondiente desde JUGAR.
+
+El launcher selecciona el paquete correspondiente al disco elegido al iniciar el juego. No necesitas Python ni instaladores adicionales. Las texturas HD no vienen incluidas.
+
+5. CONTROLES
+
+En CONTROLES puedes consultar las asignaciones del teclado y seleccionar el modo analogico o digital. Conecta el mando antes de iniciar el juego. Si no hay mando conectado, se utiliza el teclado.
+
+6. AUDIO
+
+En AUDIO puedes configurar las opciones disponibles y guardar los cambios.
+
+7. TRUCOS
+
+- Vida infinita.
+- Municion infinita.
+- Explosivos infinitos.
+- Objetos infinitos.
+- Invisibilidad.
+- Sin alertas.
+- Oxigeno infinito.
+
+Activa los trucos deseados desde TRUCOS y guarda los cambios. Inicialmente deben permanecer desactivados.
+
+8. DISCOS Y PARTIDAS GUARDADAS
+
+Configura ambos discos desde SISTEMA. Para continuar una partida del CD2, selecciona CD2 desde JUGAR.
+Las partidas se guardan en la carpeta saves. Conserva una copia antes de actualizar.
+El menu interno F1 puede aparecer en ingles. El cambio de disco durante la partida y el cambio de puerto para Psycho Mantis requieren validacion especifica en esta version.
+
+9. SOLUCION DE PROBLEMAS
+
+Comprueba que has extraido completamente el ZIP.
+Comprueba las rutas de ambos discos desde SISTEMA.
+Si el rendimiento es bajo, reduce la resolucion interna y el supermuestreo.
+Si las texturas HD no aparecen, revisa las carpetas correspondientes.
+No muevas el launcher fuera de su carpeta.
+
+10. REQUISITOS
+
+Windows x64 con .NET Framework compatible.
+Tarjeta grafica compatible con OpenGL para renderizado por hardware.
+Discos originales PAL castellano en formato CUE y BIN.
+
+11. CREDITOS Y LICENCIAS
+
+PSXRecomp: https://github.com/mstan/psxrecomp
+recomp-ui: https://github.com/mstan/recomp-ui
+Metal Gear Solid Recompiled: https://github.com/alexbeavs-ps1-ports/metal-gear-solid-recomp
+Metal Gear Solid RE:INTEGRAL: https://github.com/Drommedhar/mgs-reintegral
+Aitor Cachero - actualizacion del motor para la version PAL: https://github.com/aitorcachero/metal-gear-solid-recomp
+OpenBIOS: consultar bios/OpenBIOS.LICENSE.
+Creditos a los autores del paquete de texturas HD de GBAtemp.
+
+Proyecto desarrollado por su creador con asistencia tecnica de ChatGPT (OpenAI) en programacion, recompilacion, integracion de mejoras y documentacion.
+
+Proyecto independiente, gratuito y no comercial. Metal Gear Solid y sus marcas pertenecen a sus respectivos titulares. No existe afiliacion oficial con Konami ni OpenAI. No incluye discos originales ni BIOS comerciales de Sony.
+
+REPOSITORIO OFICIAL:
+https://github.com/josefernandez345678-dev/MGS-castellano
+
+
+============================================================
+PREPARACION AUTOMATICA DE LOS DISCOS
+============================================================
+Al guardar los dos discos desde SISTEMA, el launcher extrae y verifica automaticamente MGS1.EXE y MGS2.EXE desde los archivos BIN asociados a los CUE originales PAL castellano. No es necesario extraer estos archivos manualmente ni instalar herramientas adicionales. Cada disco utiliza su ejecutable correspondiente y su carpeta de texturas HD. Los ejecutables originales no se incluyen en la distribucion.
