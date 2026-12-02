@@ -67,10 +67,21 @@ Se respetan las licencias de los componentes originales. Consultar LICENSES. Met
 - Activacion de la proyeccion panoramica mediante GTE.
 - Compatibilidad panoramica con resolucion interna 4K y supermuestreo 2.0.
 
-## ⚠️ IMPORTANTE - Notas de instalación
+## ⚠️ IMPORTANTE
 
-- Configura ambos discos desde **SISTEMA**.
-- Para continuar una partida del CD2, selecciona **CD2 desde JUGAR**.
-- Las partidas se guardan en la carpeta **saves**. Conserva una copia antes de actualizar.
-- El menú interno F1 puede aparecer en inglés.
-- El cambio de disco durante la partida y el cambio de puerto para Psycho Mantis requieren validación específica en esta versión.
+**Cambio de disco durante la partida**
+
+Cuando el juego os pida cambiar de disco, pulsad F1. Se abrirá un menú en el que encontraréis la opción de cambio de disco, entre otras opciones.
+
+Este menú todavía está en inglés, pendiente de traducción al castellano. Disculpad las molestias.
+
+Una vez hayáis guardado la partida con el disco 2, al volver a iniciar nuestro launcher, seleccionad CD2 desde el apartado JUGAR y arrancad el juego con vuestros ajustes previamente establecidos y guardados.
+
+**Combate contra Psycho Mantis**
+
+En el mismo menú de F1 encontraréis la opción para cambiar del puerto de mando 1 al puerto 2.
+
+**Launcher propio de MGS-Castellano**
+
+El launcher descargable es completamente diferente al de los proyectos de referencia, cuenta con una interfaz propia y está íntegramente en castellano.
+
