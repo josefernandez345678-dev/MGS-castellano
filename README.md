@@ -66,3 +66,11 @@ Se respetan las licencias de los componentes originales. Consultar LICENSES. Met
 - Compatibilidad con formato ultrapanoramico 21:9.
 - Activacion de la proyeccion panoramica mediante GTE.
 - Compatibilidad panoramica con resolucion interna 4K y supermuestreo 2.0.
+
+## ⚠️ IMPORTANTE - Notas de instalación
+
+- Configura ambos discos desde **SISTEMA**.
+- Para continuar una partida del CD2, selecciona **CD2 desde JUGAR**.
+- Las partidas se guardan en la carpeta **saves**. Conserva una copia antes de actualizar.
+- El menú interno F1 puede aparecer en inglés.
+- El cambio de disco durante la partida y el cambio de puerto para Psycho Mantis requieren validación específica en esta versión.
