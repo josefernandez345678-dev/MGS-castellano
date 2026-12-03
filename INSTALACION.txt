@@ -1,5 +1,5 @@
-﻿============================================================
-              MGS-CASTELLANO v0.1.3
+============================================================
+              MGS-CASTELLANO v1.2.3
            INSTALACION Y MANUAL DE USUARIO
 ============================================================
 
@@ -23,10 +23,13 @@ Pulsa GUARDAR.
 Entra en JUGAR, selecciona el disco y comienza la partida.
 OpenBIOS se utiliza automaticamente. No necesitas configurar ninguna BIOS.
 
-2. NOVEDADES DE LA VERSION v0.1.3
+2. NOVEDADES DE LA VERSION v1.2.3
 
 Nuevo launcher dorado y negro desarrollado en C#.
 Motor PAL con mejoras graficas.
+Modo panoramico 16:9 y 21:9.
+Menus internos F10 y F7 traducidos al castellano.
+Cambio de puerto del mando integrado en F10 y Ctrl+F6.
 Perfiles graficos avanzados.
 Texturas HD independientes para ambos discos.
 Siete trucos integrados.
@@ -93,7 +96,12 @@ Activa los trucos deseados desde TRUCOS y guarda los cambios. Inicialmente deben
 
 Configura ambos discos desde SISTEMA. Para continuar una partida del CD2, selecciona CD2 desde JUGAR.
 Las partidas se guardan en la carpeta saves. Conserva una copia antes de actualizar.
-El menu interno F1 puede aparecer en ingles. El cambio de disco durante la partida y el cambio de puerto para Psycho Mantis requieren validacion especifica en esta version.
+Pulsa F10 para abrir el menu interno durante la partida.
+Para cambiar de disco, selecciona el CD correspondiente y pulsa Insertar y continuar.
+Para combatir contra Psycho Mantis, entra en MANDOS y selecciona Puerto 2. Al terminar el combate, vuelve a seleccionar Puerto 1.
+Tambien puedes cambiar de puerto mediante Ctrl+F6. Ambos sistemas estan sincronizados.
+El cambio de puerto ha sido probado durante el combate real contra Psycho Mantis.
+Pulsa F7 para acceder al menu de guardados.
 
 9. SOLUCION DE PROBLEMAS
 
