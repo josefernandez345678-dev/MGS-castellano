@@ -66,20 +66,29 @@ Se respetan las licencias de los componentes originales. Consultar LICENSES. Met
 - Compatibilidad con formato ultrapanoramico 21:9.
 - Activacion de la proyeccion panoramica mediante GTE.
 - Compatibilidad panoramica con resolucion interna 4K y supermuestreo 2.0.
+- Menus internos F10 y F7 traducidos al castellano.
+- Nueva categoria MANDOS integrada en el menu F10.
+- Cambio de puerto del mando durante la partida.
+- Atajo Ctrl+F6 sincronizado con el selector de puertos.
+- Cambio de puerto probado durante el combate contra Psycho Mantis.
 
 ## ⚠️ IMPORTANTE
 
 **Cambio de disco durante la partida**
 
-Cuando el juego os pida cambiar de disco, pulsad F1. Se abrirá un menú en el que encontraréis la opción de cambio de disco, entre otras opciones.
+Pulsa F10, selecciona el CD correspondiente y pulsa Insertar y continuar.
 
-Este menú todavía está en inglés, pendiente de traducción al castellano. Disculpad las molestias.
-
-Una vez hayáis guardado la partida con el disco 2, al volver a iniciar nuestro launcher, seleccionad CD2 desde el apartado JUGAR y arrancad el juego con vuestros ajustes previamente establecidos y guardados.
+Una vez guardada la partida en el CD2, selecciona CD2 desde JUGAR al volver a iniciar el launcher.
 
 **Combate contra Psycho Mantis**
 
-En el mismo menú de F1 encontraréis la opción para cambiar del puerto de mando 1 al puerto 2.
+Pulsa F10, entra en MANDOS y selecciona Puerto 2. Al terminar el combate, vuelve a seleccionar Puerto 1.
+
+Tambien puedes cambiar de puerto mediante Ctrl+F6. Ambos sistemas estan sincronizados y los cambios se aplican inmediatamente. Esta funcion ha sido probada durante el combate real contra Psycho Mantis.
+
+**Partidas guardadas**
+
+Pulsa F7 para acceder al menu de guardados en castellano.
 
 **Launcher propio de MGS-Castellano**
 
