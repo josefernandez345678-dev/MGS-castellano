@@ -1,8 +1,27 @@
-# MGS-Castellano v1.2.3
+# MGS-Castellano v1.2.4
 
 Proyecto independiente, gratuito y no comercial de Metal Gear Solid PAL en castellano para Windows x64.
 
-## Novedades de la version 0.1.3
+## Descarga v1.2.4
+
+[Descargar MGS-Castellano v1.2.4](https://github.com/josefernandez345678-dev/MGS-castellano/releases/download/v1.2.4/MGS-Castellano-v1.2.4.zip)
+
+## Novedades de la v1.2.4
+
+- Nuevo motor recompilado con soporte PGXP completo.
+- Correccion geometrica y perspectiva de texturas.
+- Reduccion de deformaciones y vibraciones de poligonos.
+- Perfil grafico inicial optimizado para PAL a 50 FPS.
+- Resolucion interna inicial 1080p y supermuestreo 1.0x.
+- Renderizado OpenGL y Software.
+- Python y TinyCC integrados para la generacion de overlays.
+- Emisores de juego y OpenBIOS actualizados.
+- Launcher dorado y negro actualizado a v1.2.4.
+- Menus internos F7 y F10 integramente traducidos al castellano.
+- Categorias, opciones y mensajes internos traducidos al castellano.
+- Creditos y licencias de terceros ampliados.
+
+## Caracteristicas principales
 
 - Motor PAL actualizado.
 - Nuevo launcher dorado y negro en castellano.
@@ -17,7 +36,7 @@ Proyecto independiente, gratuito y no comercial de Metal Gear Solid PAL en caste
 
 ## Instalacion
 
-1. Descargar y extraer MGS-Castellano-v1.2.3.zip.
+1. Descargar y extraer MGS-Castellano-v1.2.4.zip.
 2. Ejecutar MGS-Castellano-Launcher.exe.
 3. Entrar en SISTEMA y seleccionar los CUE originales PAL castellano de ambos discos.
 4. Pulsar GUARDAR. Los ejecutables se extraen automaticamente.
@@ -72,8 +91,7 @@ Se respetan las licencias de los componentes originales. Consultar LICENSES. Met
 - Atajo Ctrl+F6 sincronizado con el selector de puertos.
 - Cambio de puerto probado durante el combate contra Psycho Mantis.
 
-## ⚠️ IMPORTANTE
-
+## IMPORTANTE
 **Cambio de disco durante la partida**
 
 Pulsa F10, selecciona el CD correspondiente y pulsa Insertar y continuar.

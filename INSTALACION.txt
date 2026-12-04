@@ -1,5 +1,5 @@
-============================================================
-              MGS-CASTELLANO v1.2.3
+﻿============================================================
+              MGS-CASTELLANO v1.2.4
            INSTALACION Y MANUAL DE USUARIO
 ============================================================
 
@@ -23,7 +23,7 @@ Pulsa GUARDAR.
 Entra en JUGAR, selecciona el disco y comienza la partida.
 OpenBIOS se utiliza automaticamente. No necesitas configurar ninguna BIOS.
 
-2. NOVEDADES DE LA VERSION v1.2.3
+2. NOVEDADES DE LA VERSION v1.2.4
 
 Nuevo launcher dorado y negro desarrollado en C#.
 Motor PAL con mejoras graficas.
@@ -139,3 +139,20 @@ https://github.com/josefernandez345678-dev/MGS-castellano
 PREPARACION AUTOMATICA DE LOS DISCOS
 ============================================================
 Al guardar los dos discos desde SISTEMA, el launcher extrae y verifica automaticamente MGS1.EXE y MGS2.EXE desde los archivos BIN asociados a los CUE originales PAL castellano. No es necesario extraer estos archivos manualmente ni instalar herramientas adicionales. Cada disco utiliza su ejecutable correspondiente y su carpeta de texturas HD. Los ejecutables originales no se incluyen en la distribucion.
+
+# MGS-Castellano v1.2.4
+
+## Novedades
+- Motor recompilado con soporte PGXP.
+- Correccion geometrica y texturas con perspectiva.
+- Configuracion grafica optimizada para PAL 50 FPS.
+- Launcher dorado y negro actualizado a v1.2.4.
+- Renderizado OpenGL y Software.
+- Python y TinyCC integrados para generar overlays.
+- Emisores de juego y OpenBIOS actualizados.
+- OpenBIOS libre incluida.
+- Texturas HD opcionales aportadas por el usuario.
+- Creditos y licencias de terceros ampliados.
+
+Proyecto no oficial y no comercial. Requiere los discos originales del usuario.
+Consultar LICENSES y bios/OpenBIOS.LICENSE.
