@@ -18,6 +18,15 @@ Proyecto independiente, gratuito y no comercial de Metal Gear Solid PAL en caste
 
 ## Correcciones
 
+### Relacion de aspecto - v1.2.5 (06/12/2026)
+
+- Corregidos los cambios automaticos no deseados entre 4:3 y formato panoramico.
+- Corregidas las transiciones durante el codec, ascensores y cinematicas.
+- Compatibilidad comprobada con 4:3, 16:9 y 21:9 en las escenas probadas.
+- PGXP y modo hibrido 50/60 Hz conservados y verificados.
+- Reparacion incorporada al ZIP de la v1.2.5 sin cambio de version.
+
+
 ### Audio - v1.2.4
 
 Problema de audio solucionado, la nueva versión a fecha 05/12/2026 hora 20:10 ya esta publicada y disponible!
@@ -26,11 +35,20 @@ La reparación de audio se mantiene en la v1.2.5.
 
 ### Modo híbrido 50/60 Hz - EXPERIMENTAL
 
-**IMPORTANTE: este modo únicamente se ha probado en el inicio del juego y se encuentra a falta de más pruebas durante el resto de la aventura y en ambos discos.**
+**IMPORTANTE: el modo híbrido se ha probado desde el inicio hasta el primer combate contra Revolver Ocelot. Continúa siendo experimental a falta de completar las pruebas del resto de la aventura y ambos discos.**
 
 La introducción, la jugabilidad inicial, el doblaje en castellano y el cambio automático de frecuencia han funcionado correctamente en las pruebas realizadas.
 
 En nuestro equipo de pruebas, equipado con una NVIDIA GeForce RTX 3050, resolución interna 1080p, texturas HD y mejoras gráficas activadas, se han detectado bajadas puntuales de aproximadamente 50 a 40 FPS durante la cinemática inicial de la cueva.
+
+### Verificación del doblaje y modo híbrido - 06/12/2026
+
+- Modo híbrido probado hasta el primer combate contra Revolver Ocelot.
+- Voces en castellano durante el combate verificadas correctamente.
+- Cambio automático a 50 Hz durante determinados diálogos de Ocelot.
+- Regreso automático a 60 Hz durante la jugabilidad.
+- Sin aceleración perceptible de las voces ni del juego.
+- Corrección geométrica PGXP y perspectiva de texturas verificadas mediante el registro de ejecución.
 
 ### Actualización de las pruebas de rendimiento – 06/12/2026
 
