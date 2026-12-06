@@ -1,10 +1,40 @@
-# MGS-Castellano v1.2.4
+# MGS-Castellano v1.2.5
 
 Proyecto independiente, gratuito y no comercial de Metal Gear Solid PAL en castellano para Windows x64.
 
-## Descarga v1.2.4
+## Descarga v1.2.5
 
-[Descargar MGS-Castellano v1.2.4](https://github.com/josefernandez345678-dev/MGS-castellano/releases/download/v1.2.4/MGS-Castellano-v1.2.4.zip)
+[Descargar MGS-Castellano v1.2.5](https://github.com/josefernandez345678-dev/MGS-castellano/releases/download/v1.2.5/MGS-Castellano-v1.2.5.zip)
+
+## Novedades de la v1.2.5
+
+- Nuevo modo híbrido automático 50/60 Hz (EXPERIMENTAL).
+- Jugabilidad a 60 Hz y cinemáticas a 50 Hz.
+- Cambio automático de frecuencia.
+- Corrección del encuadre de imagen.
+- Selector de frecuencia integrado en GRÁFICOS.
+- Modo PAL original de 50 Hz seleccionado por defecto.
+- Launcher dorado y negro actualizado a v1.2.5.
+
+## Correcciones
+
+### Audio - v1.2.4
+
+Problema de audio solucionado, la nueva versión a fecha 05/12/2026 hora 20:10 ya esta publicada y disponible!
+
+La reparación de audio se mantiene en la v1.2.5.
+
+### Modo híbrido 50/60 Hz - EXPERIMENTAL
+
+**IMPORTANTE: este modo únicamente se ha probado en el inicio del juego y se encuentra a falta de más pruebas durante el resto de la aventura y en ambos discos.**
+
+La introducción, la jugabilidad inicial, el doblaje en castellano y el cambio automático de frecuencia han funcionado correctamente en las pruebas realizadas.
+
+En nuestro equipo de pruebas, equipado con una NVIDIA GeForce RTX 3050, resolución interna 1080p, texturas HD y mejoras gráficas activadas, se han detectado bajadas puntuales de aproximadamente 50 a 40 FPS durante la cinemática inicial de la cueva.
+
+Reducir determinados ajustes gráficos podría mejorar el rendimiento, aunque todavía está pendiente de comprobar.
+
+Los usuarios pueden regresar al modo PAL original de 50 Hz desde GRÁFICOS.
 
 ## Novedades de la v1.2.4
 
@@ -36,7 +66,7 @@ Proyecto independiente, gratuito y no comercial de Metal Gear Solid PAL en caste
 
 ## Instalacion
 
-1. Descargar y extraer MGS-Castellano-v1.2.4.zip.
+1. Descargar y extraer MGS-Castellano-v1.2.5.zip.
 2. Ejecutar MGS-Castellano-Launcher.exe.
 3. Entrar en SISTEMA y seleccionar los CUE originales PAL castellano de ambos discos.
 4. Pulsar GUARDAR. Los ejecutables se extraen automaticamente.
