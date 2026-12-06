@@ -70,6 +70,16 @@ Las pruebas se han realizado sin modificar el motor de la v1.2.5. El modo híbri
 
 Los usuarios pueden regresar al modo PAL original de 50 Hz desde GRÁFICOS.
 
+### Problemas conocidos - Truco de invisibilidad
+
+Actualmente, el truco de invisibilidad impide recoger armas nuevas, raciones y otros objetos del escenario mientras permanece activado.
+
+**Recomendamos no utilizar este truco hasta que esté reparado**, ya que podría impedir el progreso normal de la aventura.
+
+Estamos trabajando para conseguir un comportamiento similar al camuflaje óptico (Stealth Camouflage) original, sin interferir con la recogida de objetos.
+
+Esta incidencia está pendiente de reparación.
+
 ## Novedades de la v1.2.4
 
 - Nuevo motor recompilado con soporte PGXP completo.
