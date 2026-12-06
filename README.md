@@ -38,7 +38,7 @@ Tras realizar nuevas pruebas con el motor híbrido 50/60 Hz activado y una NVIDI
 
 | Resolución interna | Filtrado anisotrópico | Rendimiento en las cinemáticas iniciales |
 | --- | --- | --- |
-| 720p | No confirmado | Muy fluido |
+| 720p | x8 | Muy fluido |
 | 1080p | x4 | Fluido |
 | 1080p | x8 | Bajadas puntuales |
 | 4K | x4 | Rendimiento muy bajo |
