@@ -32,7 +32,23 @@ La introducción, la jugabilidad inicial, el doblaje en castellano y el cambio a
 
 En nuestro equipo de pruebas, equipado con una NVIDIA GeForce RTX 3050, resolución interna 1080p, texturas HD y mejoras gráficas activadas, se han detectado bajadas puntuales de aproximadamente 50 a 40 FPS durante la cinemática inicial de la cueva.
 
-Reducir determinados ajustes gráficos podría mejorar el rendimiento, aunque todavía está pendiente de comprobar.
+### Actualización de las pruebas de rendimiento – 06/12/2026
+
+Tras realizar nuevas pruebas con el motor híbrido 50/60 Hz activado y una NVIDIA GeForce RTX 3050, hemos comprobado que reducir el filtrado anisotrópico mejora considerablemente el rendimiento de las cinemáticas.
+
+| Resolución interna | Filtrado anisotrópico | Rendimiento en las cinemáticas iniciales |
+| --- | --- | --- |
+| 720p | No confirmado | Muy fluido |
+| 1080p | x4 | Fluido |
+| 1080p | x8 | Bajadas puntuales |
+| 4K | x4 | Rendimiento muy bajo |
+| 4K | Desactivado (0) | Mejora considerable |
+
+**Recomendaciones para equipos similares:** utilizar 1080p con filtrado x4 o desactivar el filtrado (0) a 4K si se producen bajadas de FPS. Estos ajustes están disponibles en GRÁFICOS.
+
+Es posible que tarjetas gráficas más potentes permitan niveles superiores de filtrado, aunque queda pendiente comprobarlo.
+
+Las pruebas se han realizado sin modificar el motor de la v1.2.5. El modo híbrido sigue siendo experimental y queda pendiente probar el resto de la aventura y ambos discos.
 
 Los usuarios pueden regresar al modo PAL original de 50 Hz desde GRÁFICOS.
 
