@@ -77,15 +77,28 @@ En AUDIO puedes configurar las opciones disponibles y guardar los cambios.
 
 7. TRUCOS
 
-- Vida infinita.
-- Municion infinita.
-- Explosivos infinitos.
-- Objetos infinitos.
-- Invisibilidad.
-- Sin alertas.
-- Oxigeno infinito.
+El menu TRUCOS incluye 15 opciones individuales:
 
-Activa los trucos deseados desde TRUCOS y guarda los cambios. Inicialmente deben permanecer desactivados.
+- Vida infinita.
+- Vida maxima.
+- Municion.
+- Explosivos.
+- Objetos.
+- Sin recargar.
+- Oxigeno.
+- Sin alerta del radar.
+- Camuflaje optico.
+- Bandana.
+- Chaleco antibalas.
+- Vision nocturna.
+- Vision termica.
+- Mascara antigas.
+- Detector de minas.
+
+Tambien incluye selector de tarjetas ID del nivel 1 al 7, selector de llave PAL normal/fria/caliente y boton DESACTIVAR TODOS.
+
+Todos los trucos permanecen desactivados por defecto. El uso de trucos puede modificar el progreso de las partidas; se recomienda utilizar partidas de prueba.
+
 
 8. DISCOS Y PARTIDAS GUARDADAS
 
