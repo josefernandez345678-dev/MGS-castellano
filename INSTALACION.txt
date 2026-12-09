@@ -1,5 +1,5 @@
 ﻿============================================================
-              MGS-CASTELLANO v1.2.4
+              MGS-CASTELLANO v1.2.7
            INSTALACION Y MANUAL DE USUARIO
 ============================================================
 
@@ -23,7 +23,15 @@ Pulsa GUARDAR.
 Entra en JUGAR, selecciona el disco y comienza la partida.
 OpenBIOS se utiliza automaticamente. No necesitas configurar ninguna BIOS.
 
-2. NOVEDADES DE LA VERSION v1.2.4
+2. NOVEDADES DE LA VERSION v1.2.7
+
+Motor actualizado a V7.
+Ajustes en la sincronizacion multihilo del renderizado y la presentacion.
+Launcher actualizado a v1.2.7.
+Se conserva el modo hibrido PAL 50/60 Hz y el doblaje original en castellano.
+Se mantienen las mejoras graficas, PGXP y los 15 trucos individuales.
+
+
 
 Nuevo launcher dorado y negro desarrollado en C#.
 Motor PAL con mejoras graficas.
