@@ -25,7 +25,7 @@ Proyecto independiente, gratuito y no comercial de Metal Gear Solid PAL en caste
 
 ## Descarga v1.2.7
 
-[Descargar MGS-Castellano v1.2.6](https://github.com/josefernandez345678-dev/MGS-castellano/releases/download/v1.2.7/MGS-Castellano-v1.2.7.zip)
+[Descargar MGS-Castellano v1.2.7](https://github.com/josefernandez345678-dev/MGS-castellano/releases/download/v1.2.7/MGS-Castellano-v1.2.7.zip)
 
 ## Novedades de la v1.2.7
 
