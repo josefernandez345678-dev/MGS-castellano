@@ -32,19 +32,6 @@ Se conserva el modo hibrido PAL 50/60 Hz y el doblaje original en castellano.
 Se mantienen las mejoras graficas, PGXP y los 15 trucos individuales.
 
 
-
-Nuevo launcher dorado y negro desarrollado en C#.
-Motor PAL con mejoras graficas.
-Modo panoramico 16:9 y 21:9.
-Menus internos F10 y F7 traducidos al castellano.
-Cambio de puerto del mando integrado en F10 y Ctrl+F6.
-Perfiles graficos avanzados.
-Texturas HD independientes para ambos discos.
-Siete trucos integrados.
-Deteccion de teclado y mandos compatibles.
-Iconos personalizados de Snake.
-Cierre automatico opcional del launcher.
-
 3. CONFIGURACION GRAFICA
 
 En GRÁFICOS puedes configurar el renderizador, pantalla, aspecto, resolucion interna, filtrado, antialiasing, VSync, PGXP, supermuestreo y efectos CRT.
