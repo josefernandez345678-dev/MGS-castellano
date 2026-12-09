@@ -1,24 +1,39 @@
-# MGS-Castellano v1.2.6
+# MGS-Castellano v1.2.7
 
-Proyecto independiente, gratuito y no comercial de Metal Gear Solid PAL en castellano para Windows x64.
-
-## Descarga v1.2.6
-
-[Descargar MGS-Castellano v1.2.6](https://github.com/josefernandez345678-dev/MGS-castellano/releases/download/v1.2.6/MGS-Castellano-v1.2.6.zip)
-
-## Novedades de la v1.2.6
+Proyecto independiente, gratuito y no comercial de Metal Gear Solid PAL en castellano para Windows x64.
 
-- Camuflaje óptico original incorporado al inventario. Permite recoger armas, raciones y objetos mientras está equipado.
-- Nuevo menú TRUCOS en castellano con 15 trucos individuales.
-- Vida infinita, vida máxima, munición, explosivos, objetos, sin recargar, oxígeno y sin alerta del radar.
-- Camuflaje óptico, bandana, chaleco antibalas, visión nocturna, visión térmica, máscara antigás y detector de minas.
-- Selector de tarjetas ID de seguridad del nivel 1 al 7.
-- Selector de llave PAL normal, fría y caliente.
-- Botón DESACTIVAR TODOS.
-- Launcher actualizado a v1.2.6.
-- 59 comprobaciones superadas durante las pruebas de desarrollo.
-- Conservadas las mejoras de audio, PGXP, relación de aspecto y modo híbrido.
-- Todos los trucos desactivados y PAL original de 50 Hz por defecto.
+> **EMPIEZA AQUÍ — LEE ESTO ANTES DE JUGAR**
+>
+> **[MANUAL COMPLETO DE INSTALACIÓN Y USO](INSTALACION.txt)** · Incluye instalación de los discos, texturas HD, controles, trucos, menús internos y solución de problemas.
+>
+> **Instalación rápida**
+> 1. Descarga el ZIP y extrae todo su contenido en una carpeta. No ejecutes el launcher desde dentro del ZIP.
+> 2. Ejecuta `MGS-Castellano-Launcher.exe`.
+> 3. En **SISTEMA**, selecciona los archivos **CUE** originales PAL castellano de CD1 y CD2 (SLES-01734 y SLES-11734), cada uno junto a su BIN.
+> 4. Pulsa **GUARDAR**. El launcher prepara automáticamente los ejecutables necesarios.
+> 5. En **JUGAR**, selecciona el disco y comienza.
+>
+> **IMPORTANTE**
+> - Se necesitan los dos discos originales PAL castellano en formato **CUE + BIN**. No selecciones BIN, ISO, CHD, PBP ni archivos comprimidos.
+> - Las texturas HD son opcionales y se descargan aparte. Consulta el apartado 4 del [manual de instalación](INSTALACION.txt).
+> - **F7** abre el menú de partidas guardadas.
+> - **F10** abre el menú interno durante el juego. Desde **MANDOS** puedes cambiar el puerto del mando.
+> - Para Psycho Mantis: selecciona **Puerto 2** en F10 > MANDOS y vuelve a **Puerto 1** al terminar. También puedes usar **Ctrl+F6**.
+> - Para cambiar de disco durante la partida: F10, selecciona el CD correspondiente y pulsa **Insertar y continuar**. Para reanudar después, selecciona ese disco también en **JUGAR**.
+> - Conserva una copia de la carpeta `saves` antes de actualizar.
+
+
+## Descarga v1.2.7
+
+[Descargar MGS-Castellano v1.2.6](https://github.com/josefernandez345678-dev/MGS-castellano/releases/download/v1.2.7/MGS-Castellano-v1.2.7.zip)
+
+## Novedades de la v1.2.7
+
+- Motor actualizado a V7.
+- Ajustes en la sincronización multihilo del renderizado y la presentación.
+- Launcher actualizado a v1.2.7.
+- Se conserva el modo híbrido PAL 50/60 Hz y el doblaje original en castellano.
+- Se mantienen las mejoras gráficas, PGXP y los 15 trucos individuales de la versión anterior.
 
 **Aviso:** los trucos pueden modificar el progreso de las partidas. Desactivarlos no elimina necesariamente los objetos adquiridos. Se recomienda utilizar partidas de prueba.
 
@@ -123,7 +138,7 @@ Los usuarios pueden regresar al modo PAL original de 50 Hz desde GRÁFICOS.
 
 ## Instalacion
 
-1. Descargar y extraer MGS-Castellano-v1.2.6.zip.
+1. Descargar y extraer MGS-Castellano-v1.2.7.zip.
 2. Ejecutar MGS-Castellano-Launcher.exe.
 3. Entrar en SISTEMA y seleccionar los CUE originales PAL castellano de ambos discos.
 4. Pulsar GUARDAR. Los ejecutables se extraen automaticamente.
