@@ -4,7 +4,7 @@ Proyecto independiente, gratuito y no comercial de Metal Gear Solid PAL en caste
 
 > **EMPIEZA AQUÍ — LEE ESTO ANTES DE JUGAR**
 >
-> **[MANUAL COMPLETO DE INSTALACIÓN Y USO](INSTALACION.txt)** · Incluye instalación de los discos, texturas HD, controles, trucos, menús internos y solución de problemas.
+> **[NOTAS DE LA v1.2.7 Y GUÍA DE DESCARGA](NOVEDADES_1.2.7.md)** · **[MANUAL COMPLETO DE INSTALACIÓN Y USO](INSTALACION.txt)** · Incluye instalación de los discos, texturas HD, controles, trucos, menús internos y solución de problemas.
 >
 > **Instalación rápida**
 > 1. Descarga el ZIP y extrae todo su contenido en una carpeta. No ejecutes el launcher desde dentro del ZIP.
