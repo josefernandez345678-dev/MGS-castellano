@@ -1,0 +1,24 @@
+{
+  "$schema": "https://recomplauncher.com/schema/recomplauncher.json",
+  "format": 1,
+  "repo": "josefernandez345678-dev/MGS-castellano",
+  "start": {
+    "program": ["MGS-Castellano-Launcher.exe"]
+  },
+  "saves": [
+    "{install}/saves"
+  ],
+  "folders": {
+    "saves": [
+      { "path": "{install}/saves" }
+    ]
+  },
+  "actions": [
+    {
+      "id": "saves",
+      "label": "Open Saves Folder",
+      "help": "Your Metal Gear Solid save files.",
+      "open": "saves"
+    }
+  ]
+}
