@@ -59,6 +59,26 @@ Para instrucciones completas, configuración y solución de problemas, consulta 
 
 **Importante sobre el modo híbrido:** es experimental. Su funcionamiento puede variar según la zona del juego y la configuración del equipo. Puedes volver al modo PAL original de 50 Hz desde las opciones gráficas.
 
+## Instalación de las texturas HD (opcional)
+
+Las texturas HD se descargan por separado; **no están incluidas** en el ZIP del proyecto.
+
+1. Descarga el [paquete de texturas HD PAL castellano de GBAtemp](https://gbatemp.net/threads/psx-metal-gear-solid-textures-hd-x4-pal-spa-sles-01734-cd1-sles-11734-cd2.680258/).
+2. Descomprime el archivo RAR con WinRAR o 7-Zip.
+3. Dentro de la carpeta donde extrajiste MGS-Castellano, abre o crea esta estructura de carpetas:
+   - **Texturas del CD1:** `mods/texture-packs/SLES-01734/replacements/`
+   - **Texturas del CD2:** `mods/texture-packs/SLES-11734/replacements/`
+4. Copia el contenido de las texturas del **CD1** dentro de `SLES-01734/replacements`.
+5. Copia el contenido de las texturas del **CD2** dentro de `SLES-11734/replacements`.
+6. No mezcles los archivos de ambos discos, no cambies sus nombres y conserva la estructura de subcarpetas que trae el paquete.
+7. Abre el launcher y entra en **GRÁFICOS**:
+   - Activa **Activar texturas HD**.
+   - Desactiva **Volcado de texturas originales**.
+   - Pulsa **GUARDAR**.
+8. Inicia el CD1 o CD2 desde **JUGAR**. El juego utilizará el paquete correspondiente al disco seleccionado.
+
+**Ojo:** las carpetas `SLES-01734` y `SLES-11734` deben estar dentro de `mods/texture-packs/` en la carpeta principal del proyecto, no dentro de la carpeta del launcher ni en la carpeta `saves`. No necesitas Python ni instalar herramientas adicionales.
+
 ## Ayuda y documentación
 
 - [Manual completo de instalación y uso](INSTALACION.txt)
