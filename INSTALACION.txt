@@ -25,17 +25,19 @@ IMPORTANTE: MANDOS Y CAMBIO DE CD DURANTE LA PARTIDA
 
 Estas teclas abren los menus internos del juego:
 
-F10 - Abre el menu interno durante la partida.
-F7  - Abre el menu de guardados.
+F10     - Abre el menu interno durante la partida.
+F7      - Abre el menu de guardados.
+Ctrl+F6 - Atajo directo para cambiar de puerto de mando.
 
 COMBATE CONTRA PSYCHO MANTIS
-1. Durante el combate, pulsa F10 para abrir el menu interno.
-2. Entra en MANDOS y selecciona Puerto 2.
-3. Continua el combate con el mando conectado al segundo puerto.
-4. Cuando termine el combate, vuelve a entrar en MANDOS y
-   selecciona Puerto 1.
+Durante el combate, pulsa Ctrl+F6 para cambiar al Puerto 2.
+Al terminar el combate, pulsa de nuevo Ctrl+F6 para volver
+al Puerto 1.
 
-Tambien puedes cambiar de puerto mediante Ctrl+F6.
+Este es el atajo rapido para cambiar de mando sin entrar
+en los menus. Si lo prefieres, tambien puedes hacerlo
+manualmente desde F10 > MANDOS, seleccionando Puerto 2
+y, al terminar el combate, Puerto 1.
 
 CAMBIO DE CD
 1. Pulsa F10 para abrir el menu interno.
@@ -181,7 +183,8 @@ antes de actualizar.
 Recuerda:
 - F7: menu de guardados.
 - F10: menu interno para cambiar mandos y discos.
-- Ctrl+F6: cambio rapido de puerto de mando.
+- Ctrl+F6: atajo directo para alternar el puerto de mando
+  (Puerto 1 / Puerto 2).
 
 ------------------------------------------------------------
 
